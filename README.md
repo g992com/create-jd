@@ -19,10 +19,11 @@
 |-------------|------|
 | `SKILL.md` | 技能主入口，含何时使用、执行流程及对详细规范的引用 |
 | `reference.md` | JD 撰写完整规范（核心定位、要求全覆盖、内容优化、衔接与格式、验收标准、需求澄清、信息获取渠道） |
+| `examples.md` | JD 通用结构模板与示例，提供推荐大纲及样例 JD，用于输出完整可投放的 JD 文本结构 |
 | `.cursor/rules/` | 项目规则（如优先检查 Skill 与 MCP） |
 
 ## 使用方式
 
 本目录若位于 `~/.cursor/skills/create-jd`，Cursor 会将其识别为个人 Skill；在对话中请求「写 JD」「优化岗位描述」「按通用 JD 规范输出」等时，Agent 会按本技能执行。
 
-详细步骤与标准见 [SKILL.md](SKILL.md)，完整撰写规范见 [reference.md](reference.md)。
+详细步骤与标准见 [SKILL.md](SKILL.md)，完整撰写规范见 [reference.md](reference.md)，通用结构模板与示例见 [examples.md](examples.md)。

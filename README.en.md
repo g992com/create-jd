@@ -19,10 +19,11 @@ A Cursor Agent Skill for writing or refining job descriptions (JD) — including
 |------|--------|
 | `SKILL.md` | Main skill entry: when to use, workflow, and pointer to the full spec |
 | `reference.md` | Full JD writing spec (position focus, requirements coverage, content rules, coherence, format, acceptance criteria, clarification questions, and how to gather market info) |
+| `examples.md` | JD structure templates and examples: recommended outline plus a sample JD for producing a complete, publishable description |
 | `.cursor/rules/` | Project rules (e.g. prefer checking Skills and MCP first) |
 
 ## How to use
 
 With this folder at `~/.cursor/skills/create-jd`, Cursor treats it as a personal skill. In chat, when you ask to “write a JD”, “improve this job description”, or “output following the general JD spec”, the agent will follow this skill.
 
-For the step-by-step workflow, see [SKILL.md](SKILL.md); for the full writing rules, see [reference.md](reference.md).
+For the step-by-step workflow, see [SKILL.md](SKILL.md); for the full writing rules, see [reference.md](reference.md); for structure templates and examples, see [examples.md](examples.md).
